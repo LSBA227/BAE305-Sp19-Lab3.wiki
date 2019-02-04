@@ -27,11 +27,18 @@ Next is the voltage drops found from the probes on the parallel circuit:
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table3.jpg)
 
-After that, resistances and the max current through the Potentiometer were found, providing the answers to Questions 3-6 (4-7 on the lab paper).
+After that, resistances and the max current through the Potentiometer were found, providing the answers to Questions 4-7.
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table4.jpg)
 
 # Discussion
+Question 1: I1=I5-I4-I2
+            I4=I1+I2-I5
+            I5=I6+I7
+
+Question 2: The branches that have the same voltages are R2+R3 and R4, R4 and R5+R6, R4 and R5+R7+R8, as well as the branches of R6 and R7+ R8. The branches with different voltage are R1 and R5.
+
+Question 3:The reason there is a difference in voltage in some branches is because of the fact that there is a combination of series and parallel elements in the circuit. R1 is in series to the entire circuit, R2 and R3 are in series but are parallel to R4, which is parallel to R5. R5 is in series with parallel of R6 and the series of R7 and R8. When solved for, voltage is conserved across all the different paths current can flow after R1, but the voltage will be different across the elements because of the way it is connected.
 
 The final step with the TinkerCAD was straightforward after getting used to the program and where its controls were at. An Arduino was easily brought out and the LED on the board and the LED connected to the circuit blinked at different rates depending on the resistance being applied to the circuit after the dial was turned.
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/arduino.jpg)
