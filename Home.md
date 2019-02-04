@@ -18,12 +18,19 @@ For the first part of the lab with the series and parallel circuits, voltage dro
 # Test Results
 The following information was found from the series circuit:
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table%201.jpg)
+
 Branch currents were then found for the parallel circuit:
+
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table2.jpg)
+
 Next is the voltage drops found from the probes on the parallel circuit:
+
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table3.jpg)
+
 After that, resistances and the max current through the Potentiometer were found, providing the answers to Questions 3-6 (4-7 on the lab paper).
+
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab3/blob/master/table4.jpg)
+
 # Discussion
 
 The final step with the TinkerCAD was straightforward after getting used to the program and where its controls were at. An Arduino was easily brought out and the LED on the board and the LED connected to the circuit blinked at different rates depending on the resistance being applied to the circuit after the dial was turned.
